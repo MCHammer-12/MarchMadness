@@ -1,0 +1,894 @@
+﻿column
+OPP SEED
+OPP TEAM
+OPP TEAM NO
+SEED
+SEED_DIFF
+TEAM
+TEAM NO
+YEAR
+loc_DIRECTION
+loc_DISTANCE (MI)
+loc_GAME CITY
+loc_GAME STATE
+loc_GAME TIME ZONE
+loc_TIME ZONES CROSSED VALUE
+team_2PT%
+team_2PT% RANK
+team_2PT%D
+team_2PT%D RANK
+team_2PTR
+team_2PTR RANK
+team_2PTRD
+team_2PTRD RANK
+team_3PT%
+team_3PT% RANK
+team_3PT%D
+team_3PT%D RANK
+team_3PTR
+team_3PTR RANK
+team_3PTRD
+team_3PTRD RANK
+team_AST%
+team_AST% RANK
+team_AVG HGT
+team_AVG HGT RANK
+team_BADJ D
+team_BADJ D RANK
+team_BADJ EM
+team_BADJ EM RANK
+team_BADJ O
+team_BADJ O RANK
+team_BADJ T
+team_BADJT RANK
+team_BARTHAG
+team_BARTHAG RANK
+team_BLK%
+team_BLK% RANK
+team_BLKED%
+team_BLKED% RANK
+team_CONF ID
+team_DREB%
+team_DREB% RANK
+team_EFF HGT
+team_EFF HGT RANK
+team_EFG%
+team_EFG% RANK
+team_EFG%D
+team_EFGD% RANK
+team_EXP
+team_EXP RANK
+team_FT%
+team_FT% RANK
+team_FTR
+team_FTR RANK
+team_FTRD
+team_FTRD RANK
+team_GAMES
+team_K DEF
+team_K OFF
+team_K TEMPO
+team_K TEMPO RANK
+team_KADJ D
+team_KADJ D RANK
+team_KADJ EM
+team_KADJ EM RANK
+team_KADJ O
+team_KADJ O RANK
+team_KADJ T
+team_KADJ T RANK
+team_KD RANK
+team_KO RANK
+team_L
+team_OP AST%
+team_OP AST% RANK
+team_OP DREB%
+team_OP DREB% RANK
+team_OP FT%
+team_OP FT% RANK
+team_OP OREB%
+team_OP OREB% RANK
+team_OREB%
+team_OREB% RANK
+team_PPPD
+team_PPPD RANK
+team_PPPO
+team_PPPO RANK
+team_QUAD ID
+team_QUAD NO
+team_RAW T
+team_RAW T RANK
+team_SEED
+team_TALENT
+team_TALENT RANK
+team_TEAM ID
+team_TOV%
+team_TOV% RANK
+team_TOV%D
+team_TOV%D RANK
+team_W
+team_WAB
+team_WIN%
+team_ap_avg_rank
+team_ap_avg_votes
+team_ap_best_rank
+team_ap_first_week
+team_ap_last_week
+team_ap_last_week_rank
+team_ap_last_week_votes
+team_ap_weeks_ranked
+team_ap_worst_rank
+team_bart_away_2PT%
+team_bart_away_2PT% RANK
+team_bart_away_2PT%D
+team_bart_away_2PT%D RANK
+team_bart_away_2PTR
+team_bart_away_2PTR RANK
+team_bart_away_2PTRD
+team_bart_away_2PTRD RANK
+team_bart_away_3PT%
+team_bart_away_3PT% RANK
+team_bart_away_3PT%D
+team_bart_away_3PT%D RANK
+team_bart_away_3PTR
+team_bart_away_3PTR RANK
+team_bart_away_3PTRD
+team_bart_away_3PTRD RANK
+team_bart_away_AST%
+team_bart_away_AST% RANK
+team_bart_away_AVG HGT
+team_bart_away_AVG HGT RANK
+team_bart_away_BADJ D
+team_bart_away_BADJ D RANK
+team_bart_away_BADJ EM
+team_bart_away_BADJ EM RANK
+team_bart_away_BADJ O
+team_bart_away_BADJ O RANK
+team_bart_away_BADJ T
+team_bart_away_BADJT RANK
+team_bart_away_BARTHAG
+team_bart_away_BARTHAG RANK
+team_bart_away_BLK%
+team_bart_away_BLK% RANK
+team_bart_away_BLKED%
+team_bart_away_BLKED% RANK
+team_bart_away_DREB%
+team_bart_away_DREB% RANK
+team_bart_away_EFF HGT
+team_bart_away_EFF HGT RANK
+team_bart_away_EFG%
+team_bart_away_EFG% RANK
+team_bart_away_EFG%D
+team_bart_away_EFGD% RANK
+team_bart_away_EXP
+team_bart_away_EXP RANK
+team_bart_away_FT%
+team_bart_away_FT% RANK
+team_bart_away_FTR
+team_bart_away_FTR RANK
+team_bart_away_FTRD
+team_bart_away_FTRD RANK
+team_bart_away_GAMES
+team_bart_away_L
+team_bart_away_OP AST%
+team_bart_away_OP AST% RANK
+team_bart_away_OP DREB%
+team_bart_away_OP DREB% RANK
+team_bart_away_OP FT%
+team_bart_away_OP FT% RANK
+team_bart_away_OP OREB%
+team_bart_away_OP OREB% RANK
+team_bart_away_OREB%
+team_bart_away_OREB% RANK
+team_bart_away_PPPD
+team_bart_away_PPPD RANK
+team_bart_away_PPPO
+team_bart_away_PPPO RANK
+team_bart_away_RAW T
+team_bart_away_RAW T RANK
+team_bart_away_SEED
+team_bart_away_TALENT
+team_bart_away_TALENT RANK
+team_bart_away_TEAM ID
+team_bart_away_TOV%
+team_bart_away_TOV% RANK
+team_bart_away_TOV%D
+team_bart_away_TOV%D RANK
+team_bart_away_W
+team_bart_away_WAB
+team_bart_away_WIN%
+team_bart_away_neutral_2PT%
+team_bart_away_neutral_2PT% RANK
+team_bart_away_neutral_2PT%D
+team_bart_away_neutral_2PT%D RANK
+team_bart_away_neutral_2PTR
+team_bart_away_neutral_2PTR RANK
+team_bart_away_neutral_2PTRD
+team_bart_away_neutral_2PTRD RANK
+team_bart_away_neutral_3PT%
+team_bart_away_neutral_3PT% RANK
+team_bart_away_neutral_3PT%D
+team_bart_away_neutral_3PT%D RANK
+team_bart_away_neutral_3PTR
+team_bart_away_neutral_3PTR RANK
+team_bart_away_neutral_3PTRD
+team_bart_away_neutral_3PTRD RANK
+team_bart_away_neutral_AST%
+team_bart_away_neutral_AST% RANK
+team_bart_away_neutral_AVG HGT
+team_bart_away_neutral_AVG HGT RANK
+team_bart_away_neutral_BADJ D
+team_bart_away_neutral_BADJ D RANK
+team_bart_away_neutral_BADJ EM
+team_bart_away_neutral_BADJ EM RANK
+team_bart_away_neutral_BADJ O
+team_bart_away_neutral_BADJ O RANK
+team_bart_away_neutral_BADJ T
+team_bart_away_neutral_BADJT RANK
+team_bart_away_neutral_BARTHAG
+team_bart_away_neutral_BARTHAG RANK
+team_bart_away_neutral_BLK%
+team_bart_away_neutral_BLK% RANK
+team_bart_away_neutral_BLKED%
+team_bart_away_neutral_BLKED% RANK
+team_bart_away_neutral_DREB%
+team_bart_away_neutral_DREB% RANK
+team_bart_away_neutral_EFF HGT
+team_bart_away_neutral_EFF HGT RANK
+team_bart_away_neutral_EFG%
+team_bart_away_neutral_EFG% RANK
+team_bart_away_neutral_EFG%D
+team_bart_away_neutral_EFGD% RANK
+team_bart_away_neutral_EXP
+team_bart_away_neutral_EXP RANK
+team_bart_away_neutral_FT%
+team_bart_away_neutral_FT% RANK
+team_bart_away_neutral_FTR
+team_bart_away_neutral_FTR RANK
+team_bart_away_neutral_FTRD
+team_bart_away_neutral_FTRD RANK
+team_bart_away_neutral_GAMES
+team_bart_away_neutral_L
+team_bart_away_neutral_OP AST%
+team_bart_away_neutral_OP AST% RANK
+team_bart_away_neutral_OP DREB%
+team_bart_away_neutral_OP DREB% RANK
+team_bart_away_neutral_OP FT%
+team_bart_away_neutral_OP FT% RANK
+team_bart_away_neutral_OP OREB%
+team_bart_away_neutral_OP OREB% RANK
+team_bart_away_neutral_OREB%
+team_bart_away_neutral_OREB% RANK
+team_bart_away_neutral_PPPD
+team_bart_away_neutral_PPPD RANK
+team_bart_away_neutral_PPPO
+team_bart_away_neutral_PPPO RANK
+team_bart_away_neutral_RAW T
+team_bart_away_neutral_RAW T RANK
+team_bart_away_neutral_SEED
+team_bart_away_neutral_TALENT
+team_bart_away_neutral_TALENT RANK
+team_bart_away_neutral_TEAM ID
+team_bart_away_neutral_TOV%
+team_bart_away_neutral_TOV% RANK
+team_bart_away_neutral_TOV%D
+team_bart_away_neutral_TOV%D RANK
+team_bart_away_neutral_W
+team_bart_away_neutral_WAB
+team_bart_away_neutral_WIN%
+team_bart_home_2PT%
+team_bart_home_2PT% RANK
+team_bart_home_2PT%D
+team_bart_home_2PT%D RANK
+team_bart_home_2PTR
+team_bart_home_2PTR RANK
+team_bart_home_2PTRD
+team_bart_home_2PTRD RANK
+team_bart_home_3PT%
+team_bart_home_3PT% RANK
+team_bart_home_3PT%D
+team_bart_home_3PT%D RANK
+team_bart_home_3PTR
+team_bart_home_3PTR RANK
+team_bart_home_3PTRD
+team_bart_home_3PTRD RANK
+team_bart_home_AST%
+team_bart_home_AST% RANK
+team_bart_home_AVG HGT
+team_bart_home_AVG HGT RANK
+team_bart_home_BADJ D
+team_bart_home_BADJ D RANK
+team_bart_home_BADJ EM
+team_bart_home_BADJ EM RANK
+team_bart_home_BADJ O
+team_bart_home_BADJ O RANK
+team_bart_home_BADJ T
+team_bart_home_BADJT RANK
+team_bart_home_BARTHAG
+team_bart_home_BARTHAG RANK
+team_bart_home_BLK%
+team_bart_home_BLK% RANK
+team_bart_home_BLKED%
+team_bart_home_BLKED% RANK
+team_bart_home_DREB%
+team_bart_home_DREB% RANK
+team_bart_home_EFF HGT
+team_bart_home_EFF HGT RANK
+team_bart_home_EFG%
+team_bart_home_EFG% RANK
+team_bart_home_EFG%D
+team_bart_home_EFGD% RANK
+team_bart_home_EXP
+team_bart_home_EXP RANK
+team_bart_home_FT%
+team_bart_home_FT% RANK
+team_bart_home_FTR
+team_bart_home_FTR RANK
+team_bart_home_FTRD
+team_bart_home_FTRD RANK
+team_bart_home_GAMES
+team_bart_home_L
+team_bart_home_OP AST%
+team_bart_home_OP AST% RANK
+team_bart_home_OP DREB%
+team_bart_home_OP DREB% RANK
+team_bart_home_OP FT%
+team_bart_home_OP FT% RANK
+team_bart_home_OP OREB%
+team_bart_home_OP OREB% RANK
+team_bart_home_OREB%
+team_bart_home_OREB% RANK
+team_bart_home_PPPD
+team_bart_home_PPPD RANK
+team_bart_home_PPPO
+team_bart_home_PPPO RANK
+team_bart_home_RAW T
+team_bart_home_RAW T RANK
+team_bart_home_SEED
+team_bart_home_TALENT
+team_bart_home_TALENT RANK
+team_bart_home_TEAM ID
+team_bart_home_TOV%
+team_bart_home_TOV% RANK
+team_bart_home_TOV%D
+team_bart_home_TOV%D RANK
+team_bart_home_W
+team_bart_home_WAB
+team_bart_home_WIN%
+team_bart_neutral_2PT%
+team_bart_neutral_2PT% RANK
+team_bart_neutral_2PT%D
+team_bart_neutral_2PT%D RANK
+team_bart_neutral_2PTR
+team_bart_neutral_2PTR RANK
+team_bart_neutral_2PTRD
+team_bart_neutral_2PTRD RANK
+team_bart_neutral_3PT%
+team_bart_neutral_3PT% RANK
+team_bart_neutral_3PT%D
+team_bart_neutral_3PT%D RANK
+team_bart_neutral_3PTR
+team_bart_neutral_3PTR RANK
+team_bart_neutral_3PTRD
+team_bart_neutral_3PTRD RANK
+team_bart_neutral_AST%
+team_bart_neutral_AST% RANK
+team_bart_neutral_AVG HGT
+team_bart_neutral_AVG HGT RANK
+team_bart_neutral_BADJ D
+team_bart_neutral_BADJ D RANK
+team_bart_neutral_BADJ EM
+team_bart_neutral_BADJ EM RANK
+team_bart_neutral_BADJ O
+team_bart_neutral_BADJ O RANK
+team_bart_neutral_BADJ T
+team_bart_neutral_BADJT RANK
+team_bart_neutral_BARTHAG
+team_bart_neutral_BARTHAG RANK
+team_bart_neutral_BLK%
+team_bart_neutral_BLK% RANK
+team_bart_neutral_BLKED%
+team_bart_neutral_BLKED% RANK
+team_bart_neutral_DREB%
+team_bart_neutral_DREB% RANK
+team_bart_neutral_EFF HGT
+team_bart_neutral_EFF HGT RANK
+team_bart_neutral_EFG%
+team_bart_neutral_EFG% RANK
+team_bart_neutral_EFG%D
+team_bart_neutral_EFGD% RANK
+team_bart_neutral_EXP
+team_bart_neutral_EXP RANK
+team_bart_neutral_FT%
+team_bart_neutral_FT% RANK
+team_bart_neutral_FTR
+team_bart_neutral_FTR RANK
+team_bart_neutral_FTRD
+team_bart_neutral_FTRD RANK
+team_bart_neutral_GAMES
+team_bart_neutral_L
+team_bart_neutral_OP AST%
+team_bart_neutral_OP AST% RANK
+team_bart_neutral_OP DREB%
+team_bart_neutral_OP DREB% RANK
+team_bart_neutral_OP FT%
+team_bart_neutral_OP FT% RANK
+team_bart_neutral_OP OREB%
+team_bart_neutral_OP OREB% RANK
+team_bart_neutral_OREB%
+team_bart_neutral_OREB% RANK
+team_bart_neutral_PPPD
+team_bart_neutral_PPPD RANK
+team_bart_neutral_PPPO
+team_bart_neutral_PPPO RANK
+team_bart_neutral_RAW T
+team_bart_neutral_RAW T RANK
+team_bart_neutral_SEED
+team_bart_neutral_TALENT
+team_bart_neutral_TALENT RANK
+team_bart_neutral_TEAM ID
+team_bart_neutral_TOV%
+team_bart_neutral_TOV% RANK
+team_bart_neutral_TOV%D
+team_bart_neutral_TOV%D RANK
+team_bart_neutral_W
+team_bart_neutral_WAB
+team_bart_neutral_WIN%
+team_conf_2PT%
+team_conf_2PT%D
+team_conf_2PTR
+team_conf_2PTRD
+team_conf_3PT%
+team_conf_3PT%D
+team_conf_3PTR
+team_conf_3PTRD
+team_conf_AST%
+team_conf_AVG HGT
+team_conf_BADJ D
+team_conf_BADJ EM
+team_conf_BADJ O
+team_conf_BADJ T
+team_conf_BARTHAG
+team_conf_BLK%
+team_conf_BLKED%
+team_conf_DREB%
+team_conf_EFF HGT
+team_conf_EFG%
+team_conf_EFGD%
+team_conf_EXP
+team_conf_FT%
+team_conf_FTR
+team_conf_FTRD
+team_conf_G
+team_conf_L
+team_conf_OP AST %
+team_conf_OP DREB%
+team_conf_OP FT%
+team_conf_OP OREB%
+team_conf_OREB%
+team_conf_PPPD
+team_conf_PPPO
+team_conf_RAW T
+team_conf_TALENT
+team_conf_TOV%
+team_conf_TOV%D
+team_conf_W
+team_conf_WAB
+team_conf_WIN%
+team_conf_away_2PT%
+team_conf_away_2PT%D
+team_conf_away_2PTR
+team_conf_away_2PTRD
+team_conf_away_3PT%
+team_conf_away_3PT%D
+team_conf_away_3PTR
+team_conf_away_3PTRD
+team_conf_away_AST%
+team_conf_away_AVG HGT
+team_conf_away_BADJ D
+team_conf_away_BADJ EM
+team_conf_away_BADJ O
+team_conf_away_BADJ T
+team_conf_away_BARTHAG
+team_conf_away_BLK%
+team_conf_away_BLKED%
+team_conf_away_DREB%
+team_conf_away_EFF HGT
+team_conf_away_EFG%
+team_conf_away_EFGD%
+team_conf_away_EXP
+team_conf_away_FT%
+team_conf_away_FTR
+team_conf_away_FTRD
+team_conf_away_G
+team_conf_away_L
+team_conf_away_OP AST %
+team_conf_away_OP DREB%
+team_conf_away_OP FT%
+team_conf_away_OP OREB%
+team_conf_away_OREB%
+team_conf_away_PPPD
+team_conf_away_PPPO
+team_conf_away_RAW T
+team_conf_away_TALENT
+team_conf_away_TOV%
+team_conf_away_TOV%D
+team_conf_away_W
+team_conf_away_WAB
+team_conf_away_WIN%
+team_conf_away_neutral_2PT%
+team_conf_away_neutral_2PT%D
+team_conf_away_neutral_2PTR
+team_conf_away_neutral_2PTRD
+team_conf_away_neutral_3PT%
+team_conf_away_neutral_3PT%D
+team_conf_away_neutral_3PTR
+team_conf_away_neutral_3PTRD
+team_conf_away_neutral_AST%
+team_conf_away_neutral_AVG HGT
+team_conf_away_neutral_BADJ D
+team_conf_away_neutral_BADJ EM
+team_conf_away_neutral_BADJ O
+team_conf_away_neutral_BADJ T
+team_conf_away_neutral_BARTHAG
+team_conf_away_neutral_BLK%
+team_conf_away_neutral_BLKED%
+team_conf_away_neutral_DREB%
+team_conf_away_neutral_EFF HGT
+team_conf_away_neutral_EFG%
+team_conf_away_neutral_EFGD%
+team_conf_away_neutral_EXP
+team_conf_away_neutral_FT%
+team_conf_away_neutral_FTR
+team_conf_away_neutral_FTRD
+team_conf_away_neutral_G
+team_conf_away_neutral_L
+team_conf_away_neutral_OP AST %
+team_conf_away_neutral_OP DREB%
+team_conf_away_neutral_OP FT%
+team_conf_away_neutral_OP OREB%
+team_conf_away_neutral_OREB%
+team_conf_away_neutral_PPPD
+team_conf_away_neutral_PPPO
+team_conf_away_neutral_RAW T
+team_conf_away_neutral_TALENT
+team_conf_away_neutral_TOV%
+team_conf_away_neutral_TOV%D
+team_conf_away_neutral_W
+team_conf_away_neutral_WAB
+team_conf_away_neutral_WIN%
+team_conf_home_2PT%
+team_conf_home_2PT%D
+team_conf_home_2PTR
+team_conf_home_2PTRD
+team_conf_home_3PT%
+team_conf_home_3PT%D
+team_conf_home_3PTR
+team_conf_home_3PTRD
+team_conf_home_AST%
+team_conf_home_AVG HGT
+team_conf_home_BADJ D
+team_conf_home_BADJ EM
+team_conf_home_BADJ O
+team_conf_home_BADJ T
+team_conf_home_BARTHAG
+team_conf_home_BLK%
+team_conf_home_BLKED%
+team_conf_home_DREB%
+team_conf_home_EFF HGT
+team_conf_home_EFG%
+team_conf_home_EFGD%
+team_conf_home_EXP
+team_conf_home_FT%
+team_conf_home_FTR
+team_conf_home_FTRD
+team_conf_home_G
+team_conf_home_L
+team_conf_home_OP AST %
+team_conf_home_OP DREB%
+team_conf_home_OP FT%
+team_conf_home_OP OREB%
+team_conf_home_OREB%
+team_conf_home_PPPD
+team_conf_home_PPPO
+team_conf_home_RAW T
+team_conf_home_TALENT
+team_conf_home_TOV%
+team_conf_home_TOV%D
+team_conf_home_W
+team_conf_home_WAB
+team_conf_home_WIN%
+team_conf_neutral_2PT%
+team_conf_neutral_2PT%D
+team_conf_neutral_2PTR
+team_conf_neutral_2PTRD
+team_conf_neutral_3PT%
+team_conf_neutral_3PT%D
+team_conf_neutral_3PTR
+team_conf_neutral_3PTRD
+team_conf_neutral_AST%
+team_conf_neutral_AVG HGT
+team_conf_neutral_BADJ D
+team_conf_neutral_BADJ EM
+team_conf_neutral_BADJ O
+team_conf_neutral_BADJ T
+team_conf_neutral_BARTHAG
+team_conf_neutral_BLK%
+team_conf_neutral_BLKED%
+team_conf_neutral_DREB%
+team_conf_neutral_EFF HGT
+team_conf_neutral_EFG%
+team_conf_neutral_EFGD%
+team_conf_neutral_EXP
+team_conf_neutral_FT%
+team_conf_neutral_FTR
+team_conf_neutral_FTRD
+team_conf_neutral_G
+team_conf_neutral_L
+team_conf_neutral_OP AST %
+team_conf_neutral_OP DREB%
+team_conf_neutral_OP FT%
+team_conf_neutral_OP OREB%
+team_conf_neutral_OREB%
+team_conf_neutral_PPPD
+team_conf_neutral_PPPO
+team_conf_neutral_RAW T
+team_conf_neutral_TALENT
+team_conf_neutral_TOV%
+team_conf_neutral_TOV%D
+team_conf_neutral_W
+team_conf_neutral_WAB
+team_conf_neutral_WIN%
+team_conf_rppf_CONF RANK
+team_conf_rppf_NPB RATING
+team_conf_rppf_RPPF RATING
+team_ev_D RATE
+team_ev_D RATE RANK
+team_ev_HOME RANK
+team_ev_KILL SHOTS CONCEDED PER GAME
+team_ev_KILL SHOTS CONCEDED PER GAME RANK
+team_ev_KILLSHOTS MARGIN
+team_ev_KILLSHOTS MARGIN RANK
+team_ev_KILLSHOTS PER GAME
+team_ev_KILLSHOTS PER GAME RANK
+team_ev_O RATE
+team_ev_O RATE RANK
+team_ev_OPPONENT ADJUST
+team_ev_OPPONENT ADJUST RANK
+team_ev_PACE ADJUST
+team_ev_PACE ADJUST RANK
+team_ev_RELATIVE RATING
+team_ev_RELATIVE RATING RANK
+team_ev_SEED
+team_ev_TOTAL KILL SHOTS
+team_ev_TOTAL KILL SHOTS CONCEDED
+team_ev_TOTAL KILL SHOTS CONCEDED RANK
+team_ev_TOTAL KILL SHOTS RANK
+team_ev_TRUE TEMPO
+team_ev_TRUE TEMPO RANK
+team_fivethirtyeight_POWER RATING
+team_fivethirtyeight_POWER RATING RANK
+team_fivethirtyeight_SEED
+team_heat_index_DRAW
+team_heat_index_NCAA S-RANK
+team_heat_index_PATH
+team_heat_index_POOL S-RANK
+team_heat_index_POOL VALUE
+team_heat_index_POWER
+team_heat_index_POWER-PATH
+team_heat_index_SEED
+team_heat_index_WINS
+team_heat_rating_SEED
+team_kp_pre_KADJ EM CHANGE
+team_kp_pre_KADJ EM RANK CHANGE
+team_kp_pre_KADJ T CHANGE
+team_kp_pre_PRESEASON KADJ D
+team_kp_pre_PRESEASON KADJ D RANK
+team_kp_pre_PRESEASON KADJ EM
+team_kp_pre_PRESEASON KADJ EM RANK
+team_kp_pre_PRESEASON KADJ O
+team_kp_pre_PRESEASON KADJ O RANK
+team_kp_pre_PRESEASON KADJ T
+team_kp_pre_PRESEASON KADJ T RANK
+team_kp_pre_SEED
+team_resume_B POWER
+team_resume_ELO
+team_resume_NET RPI
+team_resume_PLUS 500
+team_resume_Q1 PLUS Q2 W
+team_resume_Q1 W
+team_resume_Q2 W
+team_resume_Q3 Q4 L
+team_resume_RESUME
+team_resume_SEED
+team_resume_WAB RANK
+team_rppf_NPB RATING
+team_rppf_NPB RATING RANK
+team_rppf_R PACE
+team_rppf_R PACE RANK
+team_rppf_R SOS
+team_rppf_R SOS RANK
+team_rppf_RADJ D
+team_rppf_RADJ D RANK
+team_rppf_RADJ EM
+team_rppf_RADJ EM RANK
+team_rppf_RADJ O
+team_rppf_RADJ O RANK
+team_rppf_RPPF RATING
+team_rppf_RPPF RATING RANK
+team_rppf_SEED
+team_rppf_STRDE
+team_rppf_STRDE RANK
+team_rppf_STREM
+team_rppf_STREM RANK
+team_rppf_STREM RANK 2
+team_rppf_STROE
+team_rppf_STROE RANK
+team_rppf_STRT+ RANK
+team_rppf_pre_PRESEASON RPPF RATING
+team_rppf_pre_RPPF PRESEASON RANK
+team_rppf_pre_RPPF RATING CHANGE
+team_rppf_pre_RPPF RATING CHANGE RANK
+team_rppf_pre_RPPF RATING RANK CHANGE RANK
+team_rppf_pre_SEED
+team_seed_list_new
+team_seed_list_old
+team_shoot_CLOSE TWOS D SHARE
+team_shoot_CLOSE TWOS D SHARE RANK
+team_shoot_CLOSE TWOS FG%
+team_shoot_CLOSE TWOS FG% RANK
+team_shoot_CLOSE TWOS FG%D
+team_shoot_CLOSE TWOS FG%D RANK
+team_shoot_CLOSE TWOS SHARE
+team_shoot_CLOSE TWOS SHARE RANK
+team_shoot_DUNKS D SHARE
+team_shoot_DUNKS D SHARE RANK
+team_shoot_DUNKS FG%
+team_shoot_DUNKS FG% RANK
+team_shoot_DUNKS FG%D
+team_shoot_DUNKS FG%D RANK
+team_shoot_DUNKS SHARE
+team_shoot_DUNKS SHARE RANK
+team_shoot_FARTHER TWOS D SHARE
+team_shoot_FARTHER TWOS D SHARE RANK
+team_shoot_FARTHER TWOS FG%
+team_shoot_FARTHER TWOS FG% RANK
+team_shoot_FARTHER TWOS FG%D
+team_shoot_FARTHER TWOS FG%D RANK
+team_shoot_FARTHER TWOS SHARE
+team_shoot_FARTHER TWOS SHARE RANK
+team_shoot_TEAM ID
+team_shoot_THREES D SHARE
+team_shoot_THREES D SHARE RANK
+team_shoot_THREES FG%
+team_shoot_THREES FG% RANK
+team_shoot_THREES FG%D
+team_shoot_THREES FG%D RANK
+team_shoot_THREES SHARE
+team_shoot_THREES SHARE RANK
+team_tr_CONSISTENCY HI
+team_tr_CONSISTENCY LAST
+team_tr_CONSISTENCY LO
+team_tr_CONSISTENCY RANK
+team_tr_CONSISTENCY TR RATING
+team_tr_CONSISTENCY V 1-25 LOSS
+team_tr_CONSISTENCY V 1-25 WINS
+team_tr_CONSISTENCY V 26-50 LOSS
+team_tr_CONSISTENCY V 26-50 WINS
+team_tr_CONSISTENCY V 51-100 LOSS
+team_tr_CONSISTENCY V 51-100 WINS
+team_tr_HI
+team_tr_LAST
+team_tr_LO
+team_tr_LUCK HI
+team_tr_LUCK LAST
+team_tr_LUCK LO
+team_tr_LUCK RANK
+team_tr_LUCK RATING
+team_tr_LUCK V 1-25 LOSS
+team_tr_LUCK V 1-25 WINS
+team_tr_LUCK V 26-50 LOSS
+team_tr_LUCK V 26-50 WINS
+team_tr_LUCK V 51-100 LOSS
+team_tr_LUCK V 51-100 WINS
+team_tr_SEED
+team_tr_SOS HI
+team_tr_SOS LAST
+team_tr_SOS LO
+team_tr_SOS RANK
+team_tr_SOS RATING
+team_tr_TR RANK
+team_tr_TR RATING
+team_tr_V 1-25 LOSS
+team_tr_V 1-25 WINS
+team_tr_V 26-50 LOSS
+team_tr_V 26-50 WINS
+team_tr_V 51-100 LOSS
+team_tr_V 51-100 WINS
+team_tr_away_HI
+team_tr_away_LAST
+team_tr_away_LO
+team_tr_away_SEED
+team_tr_away_TR RANK
+team_tr_away_TR RATING
+team_tr_away_V 1-25 LOSS
+team_tr_away_V 1-25 WINS
+team_tr_away_V 26-50 LOSS
+team_tr_away_V 26-50 WINS
+team_tr_away_V 51-100 LOSS
+team_tr_away_V 51-100 WINS
+team_tr_home_HI
+team_tr_home_LAST
+team_tr_home_LO
+team_tr_home_SEED
+team_tr_home_TR RANK
+team_tr_home_TR RATING
+team_tr_home_V 1-25 LOSS
+team_tr_home_V 1-25 WINS
+team_tr_home_V 26-50 LOSS
+team_tr_home_V 26-50 WINS
+team_tr_home_V 51-100 LOSS
+team_tr_home_V 51-100 WINS
+team_tr_neutral_HI
+team_tr_neutral_LAST
+team_tr_neutral_LO
+team_tr_neutral_SEED
+team_tr_neutral_TR RANK
+team_tr_neutral_TR RATING
+team_tr_neutral_V 1-25 LOSS
+team_tr_neutral_V 1-25 WINS
+team_tr_neutral_V 26-50 LOSS
+team_tr_neutral_V 26-50 WINS
+team_tr_neutral_V 51-100 LOSS
+team_tr_neutral_V 51-100 WINS
+team_ts_BPI_x
+team_ts_BPI_y
+team_ts_KPI_x
+team_ts_KPI_y
+team_ts_KP_x
+team_ts_KP_y
+team_ts_NET_x
+team_ts_NET_y
+team_ts_Q1 L_x
+team_ts_Q1 L_y
+team_ts_Q1 W_x
+team_ts_Q1 W_y
+team_ts_Q1&2 L_x
+team_ts_Q1&2 L_y
+team_ts_Q1&2 W_x
+team_ts_Q1&2 W_y
+team_ts_Q1A L_x
+team_ts_Q1A L_y
+team_ts_Q1A W_x
+team_ts_Q1A W_y
+team_ts_Q2 L_x
+team_ts_Q2 L_y
+team_ts_Q2 W_x
+team_ts_Q2 W_y
+team_ts_Q3 L_x
+team_ts_Q3 L_y
+team_ts_Q3 W_x
+team_ts_Q3 W_y
+team_ts_Q4 L_x
+team_ts_Q4 L_y
+team_ts_Q4 W_x
+team_ts_Q4 W_y
+team_ts_QUALITY AVG RANK_x
+team_ts_QUALITY AVG RANK_y
+team_ts_QUALITY AVG_x
+team_ts_QUALITY AVG_y
+team_ts_RESUME AVG RANK_x
+team_ts_RESUME AVG RANK_y
+team_ts_RESUME AVG_x
+team_ts_RESUME AVG_y
+team_ts_SAG_x
+team_ts_SAG_y
+team_ts_SEED_x
+team_ts_SOR_x
+team_ts_SOR_y
+team_ts_TRK_x
+team_ts_WAB RANK_x
+team_z_rating_new
+team_z_rating_old
+team_z_rating_rank_new
+team_z_rating_rank_old

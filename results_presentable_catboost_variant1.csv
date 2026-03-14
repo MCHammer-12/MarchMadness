@@ -1,0 +1,2 @@
+﻿model_name,feature_set_version,random_state,train_size,test_size,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,test_log_loss,notes
+catboost_variant1_presentable_notebook,v4_catboost_leakage_safe_with_categorical,27,1712,428,0.8948598130841121,0.8595744680851064,0.9439252336448598,0.8997772828507795,0.9665691326753428,0.25581105228357087,80/20 grouped split by YEAR+GAME_ID; leakage-token filtered

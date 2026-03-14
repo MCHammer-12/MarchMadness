@@ -1,0 +1,5 @@
+﻿run_id,model_name,feature_set_version,random_state,train_size,test_size,test_accuracy,test_roc_auc,test_f1,test_log_loss,notes
+20260312T161611Z_logistic_regression,logistic_regression,v3_strict_plus_opp_and_diff_features,27,1712,428,0.7289719626168224,0.7756135907066118,0.7289719626168224,1.1241166029116003,"80/20 group split by YEAR+GAME_ID, held-out test only"
+20260312T161614Z_random_forest,random_forest,v3_strict_plus_opp_and_diff_features,27,1712,428,0.7242990654205608,0.7828085422307627,0.7255813953488373,0.5624746900561036,"80/20 group split by YEAR+GAME_ID, held-out test only"
+20260312T161628Z_lightgbm,lightgbm,v3_strict_plus_opp_and_diff_features,27,1712,428,0.7126168224299065,0.7948074067604158,0.7132867132867133,0.796828787063235,"80/20 group split by YEAR+GAME_ID, held-out test only"
+20260312T161610Z_dummy_most_frequent,dummy_most_frequent,v3_strict_plus_opp_and_diff_features,27,1712,428,0.5,0.5,0.0,18.021826694558573,"80/20 group split by YEAR+GAME_ID, held-out test only"

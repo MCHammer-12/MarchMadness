@@ -1,0 +1,19 @@
+{
+  "split": {
+    "random_state": 27,
+    "test_size": 0.2,
+    "grouped_by": "YEAR + GAME_ID",
+    "train_rows": 1712,
+    "test_rows": 428
+  },
+  "conclusion": {
+    "baseline_safe_accuracy": 0.6892523364485982,
+    "with_score_accuracy": 0.7009345794392523,
+    "with_round_accuracy": 0.9532710280373832,
+    "with_score_and_round_accuracy": 0.985981308411215,
+    "score_lift_over_baseline": 0.011682242990654124,
+    "round_lift_over_baseline": 0.264018691588785,
+    "both_lift_over_baseline": 0.2967289719626168
+  },
+  "interpretation": "Large lifts when score/round are included indicate leakage risk for pre-game prediction."
+}

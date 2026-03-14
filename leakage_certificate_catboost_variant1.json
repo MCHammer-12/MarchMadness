@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "model": "catboost_variant1_presentable",
+  "dataset": "game_model_ready_2008_2025.csv",
+  "random_state": 27,
+  "test_size": 0.2,
+  "n_rows": 2140,
+  "n_features": 893,
+  "n_categorical_features": 182,
+  "checks": {
+    "forbidden_token_columns_in_features": true,
+    "score_or_round_columns_in_features": true,
+    "row_index_overlap_train_test": true,
+    "group_overlap_train_test": true,
+    "target_column_in_features": true
+  },
+  "details": {
+    "forbidden_token_columns_count": 0,
+    "score_or_round_columns_count": 0,
+    "train_rows": 1712,
+    "test_rows": 428,
+    "group_overlap_count": 0,
+    "row_overlap_count": 0
+  }
+}

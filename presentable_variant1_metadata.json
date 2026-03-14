@@ -1,0 +1,11 @@
+{
+  "dataset": "game_model_ready_2008_2025.csv",
+  "timestamp_utc": "2026-03-12T16:45:35.924360+00:00",
+  "artifacts": {
+    "metrics_csv": "results_presentable_catboost_variant1.csv",
+    "confusion_matrix_csv": "confusion_matrix_catboost_variant1.csv",
+    "classification_report_txt": "classification_report_catboost_variant1.txt",
+    "test_predictions_csv": "test_predictions_catboost_variant1.csv",
+    "model_file": "best_model_catboost_variant1.joblib"
+  }
+}

@@ -1,0 +1,2 @@
+﻿test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,test_log_loss,train_rows,test_rows,random_state,test_size
+0.8948598130841121,0.8595744680851064,0.9439252336448598,0.8997772828507795,0.9665691326753428,0.25581105228357087,1712,428,27,0.2
